@@ -1,0 +1,17 @@
+node_modules/
+apps/safeview/node_modules/
+apps/dashboard/node_modules/
+apps/safeview/dist/
+apps/dashboard/dist/
+dist-electron/
+apps/
+electron/icon.ico
+electron/icon.png
+*.db
+*.zip
+*.exe
+.env
+.env.local
+.DS_Store
+Thumbs.db
+desktop.ini
